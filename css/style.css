@@ -1,0 +1,146 @@
+.nav-link{
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:700;    
+}
+.nav-link:hover{
+    color:yellow;
+}
+.nav-link-color{
+    color: white;
+}
+.nav-link-button{
+    background-color: #ffffff;
+    border: 0px solid #ffffff;
+    
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: black;
+
+    border-radius: 6px;
+    padding: 6px 20px;
+
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: all 0.2s ease;
+}
+.nav-link-button:hover{
+    background-color: gray;
+}
+
+
+/* Hero Section with Background Image */
+.hero-section {
+    background-image: url('https://meetmtp.com/wp-content/uploads/2021/02/20130509-_MG_9154-1200x674.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh; 
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}   
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(35, 31, 32, 0.2);
+}
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+    padding: 1rem;
+}
+.hero-title {
+    font-family: "Lilita One", sans-serif;
+    font-size: 6.2rem;
+    font-weight: bold;
+    margin-bottom: 4rem;
+    text-shadow: 3px 4px 0px rgba(209, 17, 17, 1);
+}
+.hero-subtitle {
+    font-family: "Epilogue", sans-serif;
+    font-size: 1.7rem;
+    margin-bottom: 2rem;
+    text-shadow: 3px 2px 0px rgba(0, 0, 0, 1);
+}
+.hero-btn {
+    background-color: #DD1111 ;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    font-size: 1.5rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+.hero-btn:hover {
+    background-color: #f0f0f0;
+    color: black;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/*Mission Content*/
+#mission-section{
+    height: 100%; 
+    background-color: #fff5e5;
+    padding-top: 100px;
+}
+#mission-header{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2.3rem;
+    margin-bottom: 0rem;
+    color:#DD1111;
+}
+#mission-body{
+    font-family: "Epilogue", sans-serif;
+    font-size: 1.2rem;
+}
+#mission-hr{
+        height: 5px;
+        color: #D11111;
+        background: #D11111;
+}
+.mission-spacer{
+    height: 6rem; 
+    background-color: #fff5e5;
+}
+
+
+
+
+
+#join-DSA-101{
+    height: 100%; 
+    background-color: #fff5e5;
+    padding-top: 45px;
+}
+
+.row-striped:nth-of-type(odd){
+    background-color: #efefef;
+    border-left: 4px #000000 solid;
+  }
+  
+  .row-striped:nth-of-type(even){
+    background-color: #ffffff;
+    border-left: 4px #efefef solid;
+  }
+  
+  .row-striped {
+      padding: 15px 0;
+  }
+
+  .badge-secondary{
+    color:#D11111;
+  }
+
+  
